@@ -1,0 +1,11 @@
+# Treat all text files consistently
+* text=auto
+
+# Force certain files to always use LF
+*.sh text eol=lf
+*.json text eol=lf
+*.css text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
